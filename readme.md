@@ -160,6 +160,7 @@ Websites that offer free beautiful website templates and themes of all types
 | [Mobirise](https://mobirise.com/html-templates/)| Great looking HTML5/CSS3 templates|
 | [Bootswatch](https://bootswatch.com/)| Free themes for Bootstrap|
 | [Onepagelove](https://onepagelove.com/)| One page websites, templates and resources|
+| [File For Freelance](https://freedl.pages.dev/)| Free downloads of website templates, design elements, freeware and code (small number of premium items) |
 
 ## CSS Frameworks
 
